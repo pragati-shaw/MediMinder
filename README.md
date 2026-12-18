@@ -144,8 +144,3 @@ npm test
 - [ ] Multiple family profiles
 - [ ] Multi-language interface
 
----
-
-## 📄 License
-
-Released under the [MIT License](LICENSE).
